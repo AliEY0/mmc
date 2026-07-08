@@ -24,9 +24,4 @@
     printf("Uitvoeringstijd: %f seconden\n", cpu_time_used);
 
 
-typedef enum {
-    PLUS
-} TokenType;
-
-
 #endif
