@@ -38,5 +38,12 @@
     vec.data[vec.size++] = (val);\
 } while(0)
 
+#define free_vector(vec) do {\
+    (vec).size = 0; \
+    (vec).capacity = 0; \
+    free((vec).data); \
+} while(0) 
+
+
 
 #endif
