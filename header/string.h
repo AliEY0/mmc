@@ -1,0 +1,22 @@
+#ifndef STRING_H
+#define STRING_H
+#include <stdio.h>
+
+#include "common.h"
+
+#define print_size_string(str) do { \
+    printf("Size of string: %zu\n", (str).size);\
+} while(0)
+
+#define size_string(str) (str).size
+
+typedef struct {
+    size_t size;
+    char *data;
+} string;
+
+
+string create_string(char *data);
+string substring(string str, u32 left_idx, u32 right_idx);
+
+#endif

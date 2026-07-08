@@ -21,7 +21,7 @@
     } while(0) 
 
 #define init_vector(vec, n) do { \
-    (vec).data = malloc((n) * sizeof(*(vec.data))); \
+    (vec).data = malloc((n) * sizeof(*(vec).data)); \
     if(!(vec).data) { \
         fprintf(stderr, "malloc failed!\n"); \
         abort(); \

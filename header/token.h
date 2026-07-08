@@ -1,5 +1,6 @@
 #ifndef TOKEN_H
 #define TOKEN_H
+#include "string.h"
 
 typedef enum {
   // Single-character tokens.
@@ -25,8 +26,7 @@ typedef enum {
 
 typedef struct {
     TokenType type;
-    char *lexeme; //dees vervangen door een string library
-    void *literal;
+    string lexeme;
     int line;
 } Token;
 
