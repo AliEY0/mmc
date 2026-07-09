@@ -2,6 +2,13 @@
 #define TOKEN_H
 #include "string.h"
 
+extern const char *all_tokens_types[];
+
+#define print_enum(n) do { \
+    printf("%s\n", all_tokens_types[n]); \
+} while(0)
+
+
 typedef enum {
 
     // Single-character tokens.

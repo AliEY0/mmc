@@ -21,7 +21,7 @@ int main() {
     printf("Aantal tokens: %d\n", n);
 
     for(int i = 0; i < n; ++i) {
-        printf("Enum: %d\n", (int)scanner.tokens.data[i].type);
+        print_enum((int)scanner.tokens.data[i].type);
     }
 
     END_CLOCK
