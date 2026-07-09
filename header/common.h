@@ -12,6 +12,10 @@
 #define i16 int16_t
 #define u8  uint8_t 
 #define i8  int8_t 
+#define bool uint8_t
+#define false (uint8_t)0
+#define true (uint8_t)1
+
 
 #define START_CLOCK \
     clock_t start, end; \
